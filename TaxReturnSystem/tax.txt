@@ -1,0 +1,200 @@
+===== TAX REPORT =====
+Name: manav
+Address: mont fertile
+Contact: 5948960
+Employment: Part-Time
+Income: 2000
+Exemption1: 12
+Exemption2: 20
+Tax: 196.8
+======================
+===== TAX REPORT =====
+Name: manav
+Address: rose belle 
+Contact: 59486060
+Employment: Part-Time
+Income: 50000
+Exemption1: 1200
+Exemption2: 2000
+Tax: 4680.0
+======================
+===== TAX REPORT =====
+Name: manav
+Address: rose belle
+Contact: 59486060
+Employment: Part-Time
+Income: 5579789
+Exemption1: 2200
+Exemption2: 2000
+Tax: 557558.9
+======================
+===== TAX REPORT =====
+Name: manav
+Address: rose belle
+Contact: 59486060
+Employment: Part-Time
+Income: 5579789
+Exemption1: 2200
+Exemption2: 2000
+Tax: 557558.9
+======================
+===== TAX REPORT =====
+Name: rtyuiolp;'
+Address: wedfgtyh
+Contact: 56464
+Employment: Part-Time
+Income: -99
+Exemption1: -6
+Exemption2: -6
+Tax: 0.0
+======================
+===== TAX REPORT =====
+Name: sam
+Address: mkrm
+Contact: 61666
+Employment: Part-Time
+Income: 500000
+Exemption1: 2000
+Exemption2: 2000
+Tax: 49600.0
+======================
+===== TAX REPORT =====
+Name: man ab
+Address: ernmkgmekgm
+Contact: 12345678
+Employment: Full-Time
+Income: 85423655320
+Exemption1: 52
+Exemption2: 515
+Tax: 8.5423654753E9
+======================
+===== TAX REPORT =====
+Name: sejal
+Address: xyb56
+Contact: 55266654
+Employment: Part-Time
+Income: 548541551516
+Exemption1: 516126262
+Exemption2: 61626262
+Tax: 5.4796379899200005E10
+======================
+===== TAX REPORT =====
+Name: jnisng
+Address: sojboirj12333333345678
+Contact: 12345678
+Employment: Part-Time
+Income: 56566666
+Exemption1: 666
+Exemption2: 666
+Tax: 5656533.4
+======================
+===== TAX REPORT =====
+Name: manav
+Address: rb
+Contact: 59486020
+Employment: Full-Time
+Income: 524852
+Exemption1: 520
+Exemption2: 6262
+Tax: 51807.0
+======================
+===== TAX REPORT =====
+Name: manav
+Address: rb
+Contact: 59486020
+Employment: Full-Time
+Income: 524852
+Exemption1: 520
+Exemption2: 6262
+Tax: 51807.0
+======================
+===== TAX REPORT =====
+Name: manav
+Address: RB
+Contact: 52304699
+Employment: Part-Time
+Income: 9.8563235E7
+Exemption 1: 66.0
+Exemption 2: 666.0
+Tax: 9856250.3
+======================
+===== TAX REPORT =====
+Name: sejal leeksha
+Address: reduit 
+Contact: 12467899
+Employment: Part-Time
+Income: 5.0E7
+Exemption 1: 12.0
+Exemption 2: 50.0
+Tax: 4999993.8
+======================
+===== TAX REPORT =====
+Name: sejal leeksha
+Address: reduit 
+Contact: 12467899
+Employment: Part-Time
+Income: 5.0E7
+Exemption 1: 12.0
+Exemption 2: 50.0
+Tax: 4999993.8
+======================
+===== TAX REPORT =====
+Name: s
+Address: s
+Contact: 12345678
+Employment: Part-Time
+Income: 45454.0
+Exemption 1: 6.0
+Exemption 2: 5.0
+Tax: 4544.3
+======================
+===== TAX REPORT =====
+Name: t1
+Address: t2
+Contact: 59489650
+Employment: Part-Time
+Income: 5210.0
+Exemption 1: 55.0
+Exemption 2: 55.0
+Tax: 510.0
+======================
+===== TAX REPORT =====
+Name: t1
+Address: t2
+Contact: 59489650
+Employment: Part-Time
+Income: 5210.0
+Exemption 1: 55.0
+Exemption 2: 55.0
+Tax: 510.0
+======================
+===== TAX REPORT =====
+Name: Manav
+Address: Rose belle 
+Contact: 59489680
+Employment: Part-Time
+Income: 50000.0
+Exemption 1: 2000.0
+Exemption 2: 1500.0
+Tax: 4650.0
+======================
+===== TAX REPORT =====
+Name: Manav Yenkutesu
+Address: Rose Belle
+Contact: 59189680
+Employment: Part-Time
+Income: 50000.5
+Exemption 1: 2500.0
+Exemption 2: 1500.0
+Tax: 4600.05
+======================
+===== TAX REPORT =====
+Name: Manav Yenkutesu
+Address: Rose Belle
+Contact: 59489680
+Employment: Part-Time
+Income: 90000.0
+Exemption 1: 1500.5
+Exemption 2: 120.99
+Tax: 8837.851
+======================
